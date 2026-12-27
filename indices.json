@@ -1,29 +1,29 @@
 {
-  "ts": 1798335795167,
+  "ts": 1798358069839,
   "list": [
     {
       "s": "^HSI",
       "name": "恒生指數",
-      "price": 22697.41,
-      "ch": 0.46
+      "price": null,
+      "ch": null
     },
     {
       "s": "^DJI",
       "name": "道瓊斯指數",
-      "price": 50539.15,
-      "ch": 0.86
+      "price": null,
+      "ch": null
     },
     {
       "s": "^IXIC",
       "name": "納斯達克指數",
-      "price": 25187.15,
-      "ch": 0.63
+      "price": null,
+      "ch": null
     },
     {
       "s": "^GSPC",
       "name": "標普500",
-      "price": 7430.93,
-      "ch": 0.71
+      "price": null,
+      "ch": null
     }
   ]
 }
